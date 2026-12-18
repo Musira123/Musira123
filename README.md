@@ -1,19 +1,17 @@
-<!-- Header banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:3a3a3a,100:e6e6e6&height=230&section=header&text=Masira%20Taj&fontSize=60&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Cybersecurity%20Student%20%7C%20Aspiring%20Security%20Researcher&descSize=18&descAlignY=60" width="100%" />
-</p>
-
-<!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/Musira123">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=F2F2F2&center=true&vCenter=true&width=700&height=60&lines=Welcome+to+my+cool+world+%F0%9F%8C%99;Isn't+it+awesome%3F+%F0%9F%98%8E;Breaking+things+(legally)+to+learn+how+to+protect+them+%F0%9F%9B%A1%EF%B8%8F;Currently+hacking+my+way+through+BS+Cybersecurity+%F0%9F%92%BB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&pause=1500&color=FF4ECD&center=true&vCenter=true&width=520&height=70&lines=Isn't+it+awesome%3F+%F0%9F%98%8E" alt="Isn't it awesome?" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/University%20of%20Peshawar-BS%20Cybersecurity-2b2b2b?style=for-the-badge&logo=academia&logoColor=white" />
-  <img src="https://img.shields.io/badge/CGPA-3.78%2F4.00-2b2b2b?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Location-Peshawar%2C%20Pakistan-2b2b2b?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:ff4ecd,50:9d4edd,100:00d4ff&height=3" width="60%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/University%20of%20Peshawar-BS%20Cybersecurity-9d4edd?style=for-the-badge&logo=academia&logoColor=white" />
+  <img src="https://img.shields.io/badge/CGPA-3.78%2F4.00-ff4ecd?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Peshawar%2C%20Pakistan-00b4d8?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
 
 ---
@@ -47,32 +45,32 @@ class Masira:
 **Languages**
 
 <p>
-  <img src="https://img.shields.io/badge/Python-2b2b2b?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-2b2b2b?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++-2b2b2b?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Assembly-2b2b2b?style=for-the-badge&logo=assemblyscript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Assembly-9d4edd?style=for-the-badge&logo=assemblyscript&logoColor=white" />
 </p>
 
 **Security & Networking**
 
 <p>
-  <img src="https://img.shields.io/badge/Kali_Linux-2b2b2b?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nmap-2b2b2b?style=for-the-badge&logo=nmap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Wireshark-2b2b2b?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metasploit-2b2b2b?style=for-the-badge&logo=metasploit&logoColor=white" />
-  <img src="https://img.shields.io/badge/OWASP_ZAP-2b2b2b?style=for-the-badge&logo=owasp&logoColor=white" />
-  <img src="https://img.shields.io/badge/OWASP_Top_10-2b2b2b?style=for-the-badge&logo=owasp&logoColor=white" />
-  <img src="https://img.shields.io/badge/John_the_Ripper-2b2b2b?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge&logo=nmap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Metasploit-e63946?style=for-the-badge&logo=metasploit&logoColor=white" />
+  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/OWASP_Top_10-ff4ecd?style=for-the-badge&logo=owasp&logoColor=white" />
+  <img src="https://img.shields.io/badge/John_the_Ripper-b30000?style=for-the-badge" />
 </p>
 
 **Systems & Others**
 
 <p>
-  <img src="https://img.shields.io/badge/Linux-2b2b2b?style=for-the-badge&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Debian-2b2b2b?style=for-the-badge&logo=debian&logoColor=white" />
-  <img src="https://img.shields.io/badge/TCP%2FIP-2b2b2b?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Git-2b2b2b?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-2b2b2b?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" />
+  <img src="https://img.shields.io/badge/TCP%2FIP-7b2cbf?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
 ---
@@ -84,14 +82,14 @@ class Masira:
     <td width="50%" valign="top">
       <h3>🕵️ <a href="https://github.com/Musira123/SiftVeil">SiftVeil</a></h3>
       <p>Python email phishing and social engineering scanner. Analyzes email content and headers, flags suspicious URLs and domains, and generates threat assessment reports.</p>
-      <img src="https://img.shields.io/badge/Python-3a3a3a?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/Phishing_Detection-3a3a3a?style=flat-square" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/Phishing_Detection-ff4ecd?style=flat-square" />
     </td>
     <td width="50%" valign="top">
       <h3>🔍 <a href="https://github.com/Musira123/mini-code-checker">mini-code-checker</a></h3>
       <p>Python security checker built on Kali Linux. Finds insecure patterns like eval, MD5, pickle and hardcoded passwords, maps findings to CWE identifiers and generates reports.</p>
-      <img src="https://img.shields.io/badge/Python-3a3a3a?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/CWE-Mapping-3a3a3a?style=flat-square" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      <img src="https://img.shields.io/badge/CWE-Mapping-00b4d8?style=flat-square" />
     </td>
   </tr>
 </table>
@@ -122,8 +120,8 @@ class Masira:
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Musira123&show_icons=true&hide_border=true&bg_color=000000&title_color=ffffff&text_color=bdbdbd&icon_color=ffffff" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Musira123&layout=compact&hide_border=true&bg_color=000000&title_color=ffffff&text_color=bdbdbd&icon_color=ffffff" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Musira123&show_icons=true&theme=radical&hide_border=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Musira123&layout=compact&theme=radical&hide_border=true" />
 </p>
 
 ---
@@ -132,19 +130,17 @@ class Masira:
 
 <p align="center">
   <a href="https://www.linkedin.com/in/masira-taj/">
-    <img src="https://img.shields.io/badge/LinkedIn-2b2b2b?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://github.com/Musira123">
-    <img src="https://img.shields.io/badge/GitHub-2b2b2b?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-9d4edd?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Musira123&label=Profile%20Views&color=cfcfcf&style=for-the-badge" />
 </p>
 
 <p align="center">
   <i>"The only truly secure system is one that is powered off, cast in a block of concrete and sealed in a lead-lined room." 😄</i>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e6e6e6,50:3a3a3a,100:000000&height=120&section=footer" width="100%" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00d4ff,50:9d4edd,100:ff4ecd&height=3" width="60%" />
+</p>
