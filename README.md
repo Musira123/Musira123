@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/University%20of%20Peshawar-BS%20Cybersecurity-9d4edd?style=for-the-badge&logo=academia&logoColor=white" />
   <img src="https://img.shields.io/badge/CGPA-3.78%2F4.00-ff4ecd?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Peshawar%2C%20Pakistan-00b4d8?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/TryHackMe-Top%203%25-FF4ECD?style=for-the-badge&logo=tryhackme&logoColor=white" />
 </p>
 
 ---
@@ -23,7 +24,7 @@ class Masira:
     def __init__(self):
         self.role      = "Cybersecurity Student @ University of Peshawar"
         self.focus     = ["Vulnerability Assessment", "Web Security", "Network Security", "Phishing Detection"]
-        self.tools     = ["Kali Linux", "Nmap", "Wireshark", "Metasploit", "OWASP ZAP", "John the Ripper"]
+        self.tools     = ["Kali Linux", "Ubuntu", "Nmap", "Wireshark", "Metasploit", "OWASP ZAP", "John the Ripper"]
         self.languages = ["Python", "Java", "C++", "Assembly"]
         self.currently = "Learning Java and Python, building security tools and solving CTFs"
         self.goal      = "Security research and entry-level roles in information security"
@@ -33,6 +34,7 @@ class Masira:
 ```
 
 - 🔭 Building Python security tools and practicing in isolated Kali Linux labs
+- 🏆 **Top 3% on TryHackMe**
 - 🎯 Completed **TryHackMe Advent of Cyber 2025** (24 days of web exploitation, log analysis, scanning and OSINT)
 - 🌱 Currently learning: Operating Systems, Information Security, Assembly Language, Algorithms
 - 🤝 Open to internships, research opportunities and junior security roles
@@ -67,6 +69,7 @@ class Masira:
 
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
   <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" />
   <img src="https://img.shields.io/badge/TCP%2FIP-7b2cbf?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
